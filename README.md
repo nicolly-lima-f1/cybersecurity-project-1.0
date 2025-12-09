@@ -18,7 +18,7 @@ The image shows a hacker trying to break weak passwords while strong passwords r
 ---
 
 ## 🚀 Next Steps
-- *Project 2.0 (In Progress):* Social Engineering + Python programming  
+- *Project 2.0 (Planned):* Network attack simulation + Python programming  
 - *Project 3.0 (Planned):* IDS/IPS applied to Formula 1 telemetry and car data
 
 ---
